@@ -1,0 +1,66 @@
+{
+  "n_samples": 4604,
+  "n_features": 146,
+  "n_chemical_systems": 3705,
+  "share_with_zero_gap": 0.532,
+  "mae_eV": {
+    "Predict the median": {
+      "random": [
+        0.976,
+        0.064
+      ],
+      "by chemical system": [
+        0.976,
+        0.04
+      ]
+    },
+    "Ridge regression": {
+      "random": [
+        0.718,
+        0.025
+      ],
+      "by chemical system": [
+        0.721,
+        0.02
+      ]
+    },
+    "Random forest": {
+      "random": [
+        0.436,
+        0.018
+      ],
+      "by chemical system": [
+        0.452,
+        0.009
+      ]
+    },
+    "XGBoost": {
+      "random": [
+        0.388,
+        0.022
+      ],
+      "by chemical system": [
+        0.402,
+        0.008
+      ]
+    }
+  },
+  "metal_auc": {
+    "Predict the median": {
+      "random": 0.5,
+      "by chemical system": 0.5
+    },
+    "Ridge regression": {
+      "random": 0.822,
+      "by chemical system": 0.823
+    },
+    "Random forest": {
+      "random": 0.912,
+      "by chemical system": 0.912
+    },
+    "XGBoost": {
+      "random": 0.923,
+      "by chemical system": 0.922
+    }
+  }
+}

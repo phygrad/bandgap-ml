@@ -1,0 +1,6 @@
+matminer
+scikit-learn
+xgboost
+matplotlib
+pandas
+numpy
